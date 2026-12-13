@@ -1,0 +1,6 @@
+{
+  "name": "SkyScout",
+  "description": "An interactive AR aircraft spotter, 3D hangar explorer, and aviation learning playground for young plane enthusiasts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
